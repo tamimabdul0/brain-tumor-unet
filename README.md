@@ -23,7 +23,7 @@ python src/visualize.py
 |-------|------|
 | Held-out test patients |0.72|
 
-![predictions](results/predictions.png)
+![predictions](predictions.png)
 
 ## Dataset
 Cheng, J. et al., brain tumor dataset (figshare). Download it yourself; the data is not in this repo.
