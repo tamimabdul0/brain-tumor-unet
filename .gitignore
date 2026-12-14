@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+data/
+checkpoints/
+results/
+*.pt
+*.pth
+*.npz
+*.nii
+*.nii.gz
+*.mat
+*.tar
+*.tar.gz
