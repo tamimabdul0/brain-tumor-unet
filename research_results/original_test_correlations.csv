@@ -1,0 +1,13 @@
+type,feature,patients_with_data,spearman_rho
+all,area_fraction,34,-0.17494270435446904
+all,shape_irregularity,34,-0.4704354469060351
+all,boundary_contrast,34,0.6605042016806721
+meningioma,area_fraction,10,-0.05454545454545454
+meningioma,shape_irregularity,10,-0.1515151515151515
+meningioma,boundary_contrast,10,0.3696969696969697
+glioma,area_fraction,13,0.13736263736263735
+glioma,shape_irregularity,13,-0.33516483516483514
+glioma,boundary_contrast,13,0.4175824175824176
+pituitary,area_fraction,11,0.11818181818181818
+pituitary,shape_irregularity,11,-0.33636363636363636
+pituitary,boundary_contrast,11,0.4090909090909091
